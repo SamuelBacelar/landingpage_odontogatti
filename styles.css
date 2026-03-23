@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero {
+    padding: 80px 20px;
+    display: flex;
+}
+
+.about {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+}
+
+.benefits {
+    padding: 80px 20px;
+}
+
+.services {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+}
+
+.experience {
+    padding: 80px 20px;
+}
+
+.testimonials {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+}
+
+.scheduling {
+    padding: 80px 20px;
+}
+
+.map {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+}
+
+.inpirational {
+    padding: 80px 20px;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 60px 20px 20px;
+}
+
+
