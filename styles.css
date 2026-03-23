@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Poppins:wght@400;500;600;800&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -5,20 +7,63 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
     color: #333;
 }
 
 .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 20px;
+}
+
+.navbar {
+    background-color: #1F4FD8;
+    color: white; 
+    
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 56px;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-menu li{
+    list-style: none;
+}
+
+.navbar-menu li a{
+    color: #fff;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
 }
 
 .hero {
     padding: 80px 20px;
     display: flex;
+}
+
+.hero .container {
+    
+}
+
+@media only screen and (min-width : 801px) {
+  .hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
 }
 
 .about {
