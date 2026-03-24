@@ -191,6 +191,50 @@ h2 {
 
 .benefits {
     padding: 80px 20px;
+    background-color: var(--primary-color);
+}
+
+.benefits h2 {
+    color: var(--white-color);
+    text-align: center;
+}
+
+@media only screen and (min-width : 600px) {
+    .benefits-grid {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+.benefit-card {
+    background-color: var(--white-color);
+    border-radius: 24px;
+    padding: 24px;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+@media only screen and (min-width : 600px) {
+    .benefit-card {
+        max-width: 265px;
+    }
+}
+
+.benefit-card h3 {
+    font-family: var(--font-family-display);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.benefit-card img {
+    display: block;
+    margin: 0 auto 16px;
 }
 
 .services {
