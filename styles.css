@@ -527,8 +527,24 @@ h2 {
     margin: 0 auto;
 }
 
-.inpirational {
-    padding: 80px 20px;
+.inspirational {
+    padding: 72px 20px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.inspirational p {
+    max-width: 270px;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+
+@media only screen and (min-width : 600px) {
+    .inspirational h2 {
+        max-width: 570px;
+        margin: 0 auto 40px;
+    }
 }
 
 .footer {
