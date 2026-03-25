@@ -436,11 +436,95 @@ h2 {
 
 .scheduling {
     padding: 80px 20px;
+    background-color: var(--primary-color);
 }
 
-.map {
-    padding: 80px 20px;
-    background-color: #f8f9fa;
+.scheduling h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--white-color);
+}
+
+@media only screen and (min-width : 600px) {
+    .scheduling-grid {
+        display: flex;
+        gap: 24px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+}
+
+.scheduling-card {
+    background-color: var(--white-color);
+    border-radius: 24px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+@media only screen and (min-width : 600px) {
+    .scheduling-card {
+        max-width: 362px;
+    }
+}
+
+
+.scheduling-step {
+    font-family: var(--font-family-display);
+    font-weight: 600;
+    font-size: 56px;
+    color: var(--light-blue-color);
+    border-right: 2px dashed var(--light-blue-color);
+    width: 80px;
+    height: 200px;
+    padding: 64px 32px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scheduling-content {
+    padding: 40px;
+}
+
+.scheduling-content img {
+    margin-bottom: 16px;
+}
+
+.scheduling button.cta-button {
+    display: block;
+    margin: 0 auto;
+}
+
+@media only screen and (min-width : 801px) {
+    .map .container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row-reverse;
+    }
+}
+
+.address {
+    padding: 72px 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.address h2 {
+    text-align: center;
+    padding-bottom: 32px;
+    border-bottom: 1px dashed var(--light-blue-color);
+}
+
+.map img {
+    width: 100%;
+    max-width: 550px;
+    display: block;
+    margin: 0 auto;
 }
 
 .inpirational {
