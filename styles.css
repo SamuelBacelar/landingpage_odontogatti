@@ -373,7 +373,7 @@ h2 {
 }
 
 
-.experience h2{
+.experience h2 {
     text-align: center;
 }
 
@@ -396,7 +396,42 @@ h2 {
 
 .testimonials {
     padding: 80px 20px;
-    background-color: #f8f9fa;
+}
+
+.testimonials h2 {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.testimonials .container {
+    margin: 0 auto;
+}
+
+@media only screen and (min-width : 801px) {
+    .testimonials .container {
+        display: flex;
+        gap: 24px;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.testimonial-card {
+    background-color: var(--light-bg-color);
+    border-radius: 24px;
+    padding: 40px;
+    max-width: 360px;
+    margin: 0 auto 24px;
+}
+
+.testimonial-card p {
+    font-size: 24px;
+    margin-bottom: 24px;
+}
+
+.testimonial-card .testimonial-author {
+    font-size: 16px;
+    font-weight: 600;
 }
 
 .scheduling {
