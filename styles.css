@@ -77,7 +77,8 @@ h2 {
 .navbar {
     background-color: #1F4FD8;
     color: white; 
-    
+    border-bottom: 1px solid var(--light-blue-color);
+    padding: 0 20px;
 }
 
 .navbar-container {
@@ -85,11 +86,21 @@ h2 {
     justify-content: space-between;
     align-items: center;
     height: 56px;
+    
 }
 
 .navbar-menu {
-    display: flex;
-    gap: 20px;
+    display: none;
+}
+
+
+
+@media only screen and (min-width : 600px) {
+    .navbar-menu {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
 }
 
 .navbar-menu li{
@@ -102,6 +113,25 @@ h2 {
     font-family: "Poppins", sans-serif;
     font-weight: 500;
     font-style: normal;
+    font-size: 16px;
+}
+
+.navbar-menu li .navbar-cta {
+    background-color: var(--green-color);
+    border: none;
+    border-radius: 32px;
+    padding: 8px 20px;
+    font-family: var(--font-family-display);
+    font-weight: 600;
+    font-style: normal;
+    font-size: 14px;
+}
+
+.navbar-menu li .navbar-cta:hover {
+    background-color: #1ebd5a;
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: 0.2s ease-in-out;
 }
 
 .hero {
