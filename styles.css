@@ -3,6 +3,7 @@
 :root {
     --primary-color: #1F4FD8;
     --light-blue-color: #7C9DFD;
+    --dark-blue-color: #1C274C;
     --light-bg-color: #EAF0FF;
     --white-color: #fff;
     --green-color: #25D366;
@@ -548,9 +549,28 @@ h2 {
 }
 
 .footer {
-    background-color: #333;
+    background-color: var(--dark-blue-color);
     color: white;
-    padding: 60px 20px 20px;
+    padding: 40px 20px;
+}
+
+.footer .logo {
+    margin-bottom: 24px;
+}
+
+.footer .phone {
+    margin-bottom: 24px;
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px dashed var(--light-blue-color);
+    padding-top: 24px;
 }
 
 
