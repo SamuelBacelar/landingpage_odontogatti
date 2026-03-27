@@ -27,6 +27,14 @@ body {
     color: #333;
 }
 
+main {
+    padding-top: 56px;
+}
+
+main.service-page {
+    padding-top: 98px;
+}
+
 .cta-button {
     width: 100%;
     height: 48px;
@@ -79,6 +87,8 @@ h2 {
     color: white; 
     border-bottom: 1px solid var(--light-blue-color);
     padding: 0 20px;
+    position: fixed;
+    width: 100%;
 }
 
 .navbar-container {
