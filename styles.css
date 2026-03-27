@@ -89,17 +89,19 @@ h2 {
     
 }
 
-.navbar-menu {
+.navbar-menu{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navbar-menu li a {
     display: none;
 }
 
-
-
 @media only screen and (min-width : 600px) {
-    .navbar-menu {
+    .navbar-menu li a{
         display: flex;
-        align-items: center;
-        gap: 40px;
     }
 }
 
@@ -141,7 +143,7 @@ h2 {
     color: var(--white-color);
 }
 
-.hero h1{
+h1{
     font-size: 40px;
     font-family: var(--font-family-display);
     font-weight: var(--font-weight-title);
@@ -342,10 +344,6 @@ h2 {
     line-height: 32px;
     margin-bottom: 16px;
 }
-
-
-
-
 
 .services-card-text p{
     margin-bottom: 24px;
@@ -607,4 +605,40 @@ h2 {
     padding-top: 24px;
 }
 
+/* --------Páginas de serviço ----------- */
 
+
+.service-page {
+    padding: 72px 20px;
+}
+
+.service-page a.back-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+    text-decoration: none;
+    font-family: var(--font-family-display);
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 40px;
+    text-decoration: underline;
+    color: #333;
+}
+
+.service-page h2 {
+    font-family: var(--font-family-display);
+    font-weight: var(--font-weight-title);
+    font-size: 32px;
+    line-height: 48px;
+    margin-bottom: 16px;
+    color: var(--primary-color);
+}
+
+.service-description {
+    margin-bottom: 48px;
+}
+
+.service-description p {
+    margin-bottom: 16px;
+}
