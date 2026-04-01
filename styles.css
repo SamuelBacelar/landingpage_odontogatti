@@ -27,17 +27,27 @@ body {
     color: #333;
 }
 
+.disclaimer {
+    background-color: #AA2A2A;
+    color: var(--white-color);
+    padding: 8px 20px;
+    font-family: var(--font-family-display);
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 20px;
+}
+
 img {
     max-width: 100%;
     height: auto;
 }
 
-main {
-    padding-top: 56px;
-}
-
 main.service-page {
-    padding-top: 98px;
+    padding-top: 96px;
 }
 
 .cta-button {
@@ -81,7 +91,6 @@ h2 {
     }
 }
 
-
 .container {
     max-width: 1200px;
     width: 100%;
@@ -93,8 +102,10 @@ h2 {
     color: white; 
     border-bottom: 1px solid var(--light-blue-color);
     padding: 0 20px;
-    position: fixed;
+    position: sticky;
+    top: 0;
     width: 100%;
+    /* z-index: 1000; */
 }
 
 .navbar-container {
@@ -105,7 +116,7 @@ h2 {
     
 }
 
-.navbar-menu{
+.navbar-menu {
     display: flex;
     align-items: center;
     gap: 40px;
@@ -121,11 +132,11 @@ h2 {
     }
 }
 
-.navbar-menu li{
+.navbar-menu li {
     list-style: none;
 }
 
-.navbar-menu li a{
+.navbar-menu li a {
     color: #fff;
     text-decoration: none;
     font-family: "Poppins", sans-serif;
@@ -160,7 +171,7 @@ h2 {
     padding: 72px 20px;
 }
 
-h1{
+h1 {
     font-size: 40px;
     font-family: var(--font-family-display);
     font-weight: var(--font-weight-title);
@@ -195,14 +206,14 @@ h1{
     margin-bottom: 32px;
 }
 
-.hero-text p.disclaimer {
+.hero-text p.complementary {
     margin-top: 32px;
     font-size: 14px;
     text-align: center;
 }
 
 @media only screen and (min-width : 600px) {
-    .hero-text p.disclaimer {
+    .hero-text p.complementary {
         text-align: left;
     }
 }
@@ -358,7 +369,7 @@ h1{
 }
 
 
-.services-card img{
+.services-card img {
     width: 100%;
 }
 
@@ -372,7 +383,7 @@ h1{
     }
 }
 
-.services-card-text h3{
+.services-card-text h3 {
     font-family: var(--font-family-display);
     font-weight: 600;
     font-size: 24px;
@@ -380,7 +391,7 @@ h1{
     margin-bottom: 16px;
 }
 
-.services-card-text p{
+.services-card-text p {
     margin-bottom: 24px;
 }
 
@@ -388,7 +399,7 @@ h1{
     margin-bottom: 24px;
 }
 
-.services-card-text li{
+.services-card-text li {
     list-style: none;
     background-image: url("images/list-dot.svg");
     background-repeat: no-repeat;
@@ -408,7 +419,7 @@ h1{
     cursor: pointer;
 }
 
-.services button.cta-button{
+.services button.cta-button {
     display: block;
     margin: 0 auto;
 }
