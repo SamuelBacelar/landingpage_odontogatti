@@ -27,6 +27,11 @@ body {
     color: #333;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 main {
     padding-top: 56px;
 }
@@ -79,6 +84,7 @@ h2 {
 
 .container {
     max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -151,6 +157,7 @@ h2 {
     display: flex;
     background-color: var(--primary-color);
     color: var(--white-color);
+    padding: 72px 20px;
 }
 
 h1{
@@ -161,22 +168,28 @@ h1{
     margin-bottom: 32px;
 }
 
-.hero .container {
-    
+@media only screen and (min-width : 1025px) {
+    h1 {
+        font-size: 48px;
+        line-height: 64px;
+    }
 }
 
-@media only screen and (min-width : 801px) {
+@media only screen and (min-width : 1025px) {
   .hero .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 24px;
   }
 }
 
-.hero-text {
-    max-width: 650px;
-    padding: 48px 20px;
+@media only screen and (min-width : 1025px) {
+    .hero-text {
+        max-width: 675px;
+    }
 }
+
 
 .hero-text p {
     margin-bottom: 32px;
@@ -195,29 +208,41 @@ h1{
 }
 
 .hero-image {
-    width: 100%;
-    max-width: 580px;
     display: block;
     margin: 0 auto;
+}
+
+@media only screen and (min-width : 1025px) {
+    .hero-image {
+        max-width: 450px;
+    }
 }
 
 .about {
     padding: 72px 20px;
 }
 
-@media only screen and (min-width : 801px) {
+@media only screen and (min-width : 1025px) {
     .about .container {
         display: flex;
         justify-content: space-between;
         align-items: center;
         flex-direction: row-reverse;
+        gap: 40px;
     }
 }
 
 .about-text {
     margin-bottom: 40px;
-    max-width: 550px;
 }
+
+@media only screen and (min-width : 1025px) {
+    .about-text {
+        margin-bottom: 40px;
+        max-width: 550px;
+    }
+}
+
 
 .about-text p:first-of-type {
     margin-bottom: 16px;
@@ -463,8 +488,14 @@ h1{
     background-color: var(--light-bg-color);
     border-radius: 24px;
     padding: 40px;
-    max-width: 360px;
+    max-width: 100%;
     margin: 0 auto 24px;
+}
+
+@media only screen and (min-width : 801px) {
+    .testimonial-card {
+        max-width: 360px;
+    }
 }
 
 .testimonial-card p {
@@ -542,7 +573,7 @@ h1{
     margin: 0 auto;
 }
 
-@media only screen and (min-width : 801px) {
+@media only screen and (min-width : 1025px) {
     .map .container{
         display: flex;
         justify-content: space-between;
@@ -565,9 +596,14 @@ h1{
 
 .map img {
     width: 100%;
-    max-width: 550px;
     display: block;
     margin: 0 auto;
+}
+
+@media only screen and (min-width : 1025px) {
+    .map img {
+        max-width: 550px;
+    }
 }
 
 .inspirational {
